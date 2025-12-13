@@ -6,7 +6,7 @@ bp = Blueprint('ordenes', __name__, url_prefix='/api')
 def get_connection():
     return pymysql.connect(
         host='localhost',
-        user='root', password='', database='activos',
+        user='root', password='admin', database='activos',
         charset='utf8mb4', cursorclass=pymysql.cursors.DictCursor
     )
 
